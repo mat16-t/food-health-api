@@ -1,6 +1,6 @@
 fastapi==0.68.0
 uvicorn==0.15.0
-tensorflow-cpu==2.6.0  # Using CPU version to reduce slug size
+tensorflow-cpu==2.20.0  # Using CPU version to reduce slug size
 firebase-admin==5.0.0
 python-multipart==0.0.5
 requests==2.26.0
