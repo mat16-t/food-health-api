@@ -40,8 +40,8 @@ firebase-service-account.json
 
 # Model files (handle separately)
 # model/*.h5
-model/*.save
-model/*.json
+# model/*.save
+# model/*.json
 
 # Logs
 *.log
