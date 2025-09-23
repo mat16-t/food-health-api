@@ -39,7 +39,7 @@ firebase-service-account.json
 .env
 
 # Model files (handle separately)
-model/*.h5
+# model/*.h5
 model/*.save
 model/*.json
 
