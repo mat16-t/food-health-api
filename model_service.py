@@ -190,3 +190,4 @@ class ModelService:
             model_label=pred_class,
             proba=proba[0]
         )
+
